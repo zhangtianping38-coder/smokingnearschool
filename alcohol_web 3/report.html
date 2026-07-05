@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Consultation and Reporting - Campus Tobacco and Alcohol Sales Control</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site_header">
+		<div class="container nav_wrap">
+			<a class="brand" href="index.html">
+				<strong>Campus Tobacco and Alcohol Sales Control</strong>
+				<span>Research and governance plan for Huaihai Road Subdistrict, Xuhui District</span>
+			</a>
+			<nav class="nav_links">
+				<a href="index.html">Home</a>
+				<a href="research.html">Research Overview</a>
+				<a href="data.html">Research Data</a>
+				<a href="risk-control.html">Digital Risk Control</a>
+				<a href="governance.html">Governance Measures</a>
+				<a href="implementation.html">Implementation</a>
+				<a href="policy.html">Policy Files</a>
+				<a class="active" href="report.html">Report</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="page_intro">
+			<div class="container">
+				<div class="breadcrumb">Home / Consultation and Reporting</div>
+				<h1>Consultation and Reporting</h1>
+				<p>This page provides feedback submission, offline contact channels, and reporting guidance to support public supervision.</p>
+			</div>
+		</section>
+
+		<section>
+			<div class="container contact_grid">
+				<form class="contact_card feedback_form" action="mailto:report@example.com" method="post" enctype="text/plain">
+					<div class="tag">Feedback</div>
+					<h3>Submit a violation lead</h3>
+					<label>
+						<span>Contact name and details</span>
+						<input type="text" name="contact" placeholder="Name / phone / email">
+					</label>
+					<label>
+						<span>Store name and location</span>
+						<input type="text" name="store" required placeholder="Example: store name, street and number">
+					</label>
+					<label>
+						<span>Time discovered</span>
+						<input type="datetime-local" name="found_time">
+					</label>
+					<label>
+						<span>Product category</span>
+						<select name="category">
+							<option value="Tobacco">Tobacco</option>
+							<option value="Alcohol">Alcohol</option>
+							<option value="E-cigarette">E-cigarette</option>
+							<option value="Other">Other</option>
+						</select>
+					</label>
+					<label>
+						<span>Description</span>
+						<textarea name="description" rows="5" required placeholder="Describe the purchase scenario, whether age was checked, and whether receipts or payment records are available"></textarea>
+					</label>
+					<label class="check_row">
+						<input type="checkbox" name="confirm" required>
+						<span>I confirm the information is true and may be used for lead verification.</span>
+					</label>
+					<button class="button_link" type="submit">Submit feedback</button>
+				</form>
+				<div class="contact_card">
+					<div class="tag">Offline Channels</div>
+					<h3>Contact and reporting suggestions</h3>
+					<ul class="contact_list">
+						<li>Report suspected violations around schools to the subdistrict community workstation</li>
+						<li>Submit store name, time, and transaction clues to market regulators</li>
+						<li>When needed, also notify the school, parent committee, or community grid staff</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<div class="container grid_2">
+				<div class="notice_box">
+					<h3>Submission Tips</h3>
+					<p>Useful reports should include store location, time, product type, and payment method. If a payment-platform transaction was involved, order information can support verification.</p>
+				</div>
+				<div class="highlight_box">
+					<h3>Site Note</h3>
+					<p>This is a demonstration page focused on governance information and lead-submission guidance. Real forms, map location, or back-office case management can be added later.</p>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container footer_bar">
+			<div><strong>Consultation and Reporting</strong><div class="footer_note">Problem lead feedback and public supervision entry.</div></div>
+			<a class="button_link secondary" href="index.html">Back to home</a>
+		</div>
+	</footer>
+</body>
+</html>

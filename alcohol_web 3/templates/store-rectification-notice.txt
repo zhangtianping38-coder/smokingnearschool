@@ -1,0 +1,20 @@
+Store Correction Notice Template for Campus Tobacco and Alcohol Sales Control
+
+Store name: ____________________
+Store address: ____________________
+Inspection date: ____________________
+
+Issues Found:
+1. Age or identity documents were not checked as required.
+2. There is a risk of selling tobacco, alcohol, or alcoholic beverages to minors.
+3. Sales-prohibition signs or special-goods sales procedures were not implemented as required.
+
+Correction Requirements:
+1. Immediately stop selling tobacco, alcohol, and alcoholic beverages to minors.
+2. Verify the buyer's age and valid identity document before selling related goods.
+3. Chain stores should connect to payment-platform age-verification interfaces as required.
+4. Private stores should standardize business payment codes and cooperate with follow-up inspections by the subdistrict and regulators.
+
+Correction deadline: ____________________
+Follow-up arrangement: ____________________
+Recorded by: ____________________

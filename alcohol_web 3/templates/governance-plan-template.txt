@@ -1,0 +1,27 @@
+Campus Tobacco and Alcohol Sales Control Governance Plan Template
+
+1. Governance Target
+School name: ____________________
+Key area: 500 meters around the campus
+Store list: ____ chain convenience stores, ____ private stores
+
+2. Problem Overview
+1. Main issues among chain stores: ____________________
+2. Main issues among private stores: ____________________
+3. High-risk time periods: ____________________
+
+3. Governance Measures
+1. Chain stores: connect to payment-platform age-verification interfaces and enable real-name access, triple verification, merchant qualification binding, and transaction tracing rules.
+2. Private stores: standardize business payment codes, post sales-prohibition signs, provide age-verification guidance, and include stores in grid inspections.
+3. Regulatory coordination: market regulators, subdistrict communities, schools, payment platforms, and chain headquarters establish a shared lead mechanism.
+
+4. Responsibility Allocation
+Market regulators: ____________________
+Subdistrict communities: ____________________
+Payment platforms: ____________________
+Chain headquarters: ____________________
+Schools and parent committees: ____________________
+
+5. Follow-up and Evaluation
+Follow-up cycle: ____________________
+Evaluation indicators: number of illegal sales, age-verification execution rate, risk-control connection rate, and report closure rate.
